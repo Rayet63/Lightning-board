@@ -1,0 +1,37 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Build / temp
+/build/
+/dist/
+/out/
+/tmp/
+*.log
+
+# Android / APK tooling
+*.apk
+*.apks
+*.aab
+*.idsig
+*.keystore
+*.jks
+
+# Decompile/workspace artifacts
+baksmali-*/
+smali*/
+cmpA/
+cmpB/
+cmpC/
+pristine*/
+sources/
+proto/work/
+proto/out/
+
+# Local secrets
+*.env
+.env.*
+credentials*.json
