@@ -65,6 +65,12 @@ Most keyboards force a tradeoff: powerful but messy, or simple but limited. Ligh
 4. Install/update LightningBoard.
 5. Enable LightningBoard in Android keyboard/input settings and select it as your keyboard.
 
+### Ready-made config backup (snippets, scripts & automations)
+This repo includes [`lightningboard-backup.json`](lightningboard-backup.json) — a backup with preconfigured snippets, scripts, and automations so you can set things up quickly.
+
+1. Download/import the backup JSON from LightningBoard/Gboard patches backup settings.
+2. **Important:** add your **AI API key** in the **Automations → API key** section to use all automations properly.
+
 ### Update notes
 - Because each build is version-bumped, newer builds can be installed as proper updates (when signatures match).
 - If you get a signature/install conflict, uninstall the old build first (this may reset keyboard settings).
